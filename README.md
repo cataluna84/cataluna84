@@ -38,6 +38,7 @@ My research spans **Computer Vision**, **State Space Models** (S4 / S5 / Mamba),
 | 🥉 **HF Flax/JAX Sprint** | 3rd place — CLIP-RSICD (satellite images) |
 | 📊 **Kaggle** | Competitions Expert · rank 2,717 / 229,041 · 1 Silver + 3 Bronze across 22 completed competitions |
 | 🤗 **HuggingFace** | 16 models published (NER, text generation, language ID, image generation) |
+| 📈 **Weights & Biases** | 1,312 experiment runs logged across 36 tracked ML projects |
 
 ---
 
@@ -67,6 +68,7 @@ My research spans **Computer Vision**, **State Space Models** (S4 / S5 / Mamba),
 
 ## 🤝 Open source contributions
 
+- **OpenWhispr** — [`openwhispr`](https://github.com/OpenWhispr/openwhispr): [PR #3687](https://github.com/OpenWhispr/openwhispr/pull/3687) (Shared ONNX Runtime GPU Pack: Linux CUDA 13.0 / cuDNN 9.13 + Windows DirectML, 149/149 tests) and [PR #3716](https://github.com/OpenWhispr/openwhispr/pull/3716) (Unified ONNX Speaker Diarization, boundary-chunked local ASR & crash-resumable jobs, 660/660 tests)
 - **Google DeepMind** — [`penzai`](https://github.com/google-deepmind/penzai) (JAX neural network library)
 - **TransformerLens** — [`TransformerLens`](https://github.com/TransformerLensOrg/TransformerLens) (mechanistic interpretability)
 - **Kyutai Labs** — [`moshi`](https://github.com/kyutai-labs/moshi) (open-source speech-text foundation model)
@@ -106,6 +108,8 @@ My research spans **Computer Vision**, **State Space Models** (S4 / S5 / Mamba),
 
 ## 🌱 Community & leadership
 
+- **OpenAI** — Codex Ambassador (Dec 2026–Present; organized Lucknow Builder Meetup with OpenAI)
+- **Capy.ai** — [Capy Ambassador](https://capyai.notion.site/ambassadors) (Dec 2026–Present; cloud coding-agent workflows, guides, OSS & workshops)
 - **Cohere Labs** — Community Lead (Computer Vision sub-field) & Researcher
 - **TWiML** (This Week in ML) — Contributor Lead, 5+ years moderating weekly GenAI meetups
 - **Lucknow AI Labs** — Core organizer, Research Paper Team lead
